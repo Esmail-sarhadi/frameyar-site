@@ -1,0 +1,72 @@
+import { useEffect, useState } from "react";
+import type { Lang } from "../i18n";
+import { STR } from "../i18n";
+
+interface Props {
+  lang: Lang;
+  onToggleLang: () => void;
+  onOpenTour: () => void;
+}
+
+export default function Header({ lang, onToggleLang, onOpenTour }: Props) {
+  const t = STR[lang];
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  return (
+    <header className={`site-header ${scrolled ? "is-scrolled" : ""}`}>
+      <div className="shell header-in">
+        <a className="brand" href="#top" aria-label="Frameyar">
+          <img src="/assets/logo.svg" alt="" width={32} height={32} />
+          <span className="brand-word">
+            <span className="brand-fa">{t.brand}</span>
+            <span className="brand-latin">FRAMEYAR</span>
+          </span>
+        </a>
+
+        <nav className="nav" aria-label="Primary">
+          <a href="#why">{t.navWhy}</a>
+          <a href="#features">{t.navFeatures}</a>
+          <a href="#templates">{t.navTemplates}</a>
+          <a href="#join">{t.navJoin}</a>
+        </nav>
+
+        <div className="header-actions">
+          <button type="button" className="tour-pill" onClick={onOpenTour}>
+            <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
+              <circle cx="8" cy="8" r="6.4" stroke="currentColor" strokeWidth="1.5" fill="none" />
+              <path d="M6.6 5.6 10.4 8l-3.8 2.4z" fill="currentColor" />
+            </svg>
+            {t.navTour}
+          </button>
+          <button
+            type="button"
+            className="lang-btn"
+            onClick={onToggleLang}
+            aria-label={t.switchTo}
+            title={t.switchTo}
+          >
+            {lang === "fa" ? "EN" : "فا"}
+          </button>
+          <a
+            className="gh-btn"
+            href="https://github.com/Esmail-sarhadi"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+            </svg>
+            {t.navGithub}
+          </a>
+        </div>
+      </div>
+    </header>
+  );
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Frameyar mark">
+  <defs>
+    <linearGradient id="fy-frame" x1="9" y1="7" x2="56" y2="57" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C6CF0"/>
+      <stop offset="0.52" stop-color="#B06CE0"/>
+      <stop offset="1" stop-color="#F28BB4"/>
+    </linearGradient>
+  </defs>
+  <path d="M56 39V20a12 12 0 0 0-12-12H20A12 12 0 0 0 8 20v24a12 12 0 0 0 12 12h24a12 12 0 0 0 12-12V38"
+        stroke="url(#fy-frame)" stroke-width="6.4" stroke-linecap="round"/>
+  <path d="M26 24.5c0-2.1 2.3-3.4 4.2-2.3l12.1 7.5a2.7 2.7 0 0 1 0 4.6L30.2 41.8c-1.9 1.1-4.2-.2-4.2-2.3z"
+        fill="url(#fy-frame)"/>
+  <path d="M49 4c0 5.2-2.2 7.4-7.4 7.4C46.8 11.4 49 13.6 49 18.8c0-5.2 2.2-7.4 7.4-7.4C51.2 11.4 49 9.2 49 4Z"
+        fill="#FFB86B"/>
+</svg>

@@ -1,0 +1,764 @@
+{
+ "version": 1,
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "rect_space": "normalized (0..1) within the viewport of the shot",
+ "ui": {
+  "step_fa": "قدم {current} از {total}",
+  "step_en": "Step {current} of {total}",
+  "prev": {
+   "fa": "قبلی",
+   "en": "Back"
+  },
+  "next": {
+   "fa": "بعدی",
+   "en": "Next"
+  },
+  "done": {
+   "fa": "پایان",
+   "en": "Done"
+  },
+  "kicker": {
+   "fa": "راهنمای فریمیار",
+   "en": "Frameyar guide"
+  }
+ },
+ "steps": [
+  {
+   "id": "welcome",
+   "shot": {
+    "fa": "shots/welcome.png",
+    "en": "shots/welcome.png"
+   },
+   "rect": {
+    "fa": null,
+    "en": null
+   },
+   "fa": {
+    "title": "به فریم‌یار خوش آمدی",
+    "body": "این استودیو روی ماشین خودت اجرا میشود. تور روی هر بخش زوم میکند و کارش را میگوید، به فارسی و انگلیسی."
+   },
+   "en": {
+    "title": "Welcome to Frameyar",
+    "body": "This studio runs on your own machine. The tour zooms into every part and says what it does, in Persian and English."
+   }
+  },
+  {
+   "id": "header",
+   "shot": {
+    "fa": "shots/header.png",
+    "en": "shots/header.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0,
+     "y": 0,
+     "w": 1,
+     "h": 0.044444444444444446
+    },
+    "en": {
+     "x": 0,
+     "y": 0,
+     "w": 1,
+     "h": 0.044444444444444446
+    }
+   },
+   "fa": {
+    "title": "نوار بالا",
+    "body": "همه‌ی ابزارهای اصلی اینجا هستند: نام پروژه، ابزارهای ویرایش، زبان، پنجره‌ها، اشتراک و خروجی. قدم‌های بعدی یکی‌یکی نشانشان میدهند."
+   },
+   "en": {
+    "title": "The top bar",
+    "body": "Every main tool lives here: the project name, the editing tools, language, windows, sharing and export. The next steps take them one by one."
+   }
+  },
+  {
+   "id": "project",
+   "shot": {
+    "fa": "shots/project.png",
+    "en": "shots/project.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.88546875,
+     "y": 0.009444444444444445,
+     "w": 0.10703125,
+     "h": 0.024444444444444446
+    },
+    "en": {
+     "x": 0.0075,
+     "y": 0.009444444444444445,
+     "w": 0.117373046875,
+     "h": 0.024444444444444446
+    }
+   },
+   "fa": {
+    "title": "نام پروژه",
+    "body": "پروژه‌ای که باز است. هر پروژه یک پوشه روی دیسک توست و فایل‌های HTML فیلم درونش قرار دارند."
+   },
+   "en": {
+    "title": "Project name",
+    "body": "The project that is open. A project is a folder on your disk, and the film's HTML files live inside it."
+   }
+  },
+  {
+   "id": "tools",
+   "shot": {
+    "fa": "shots/tools.png",
+    "en": "shots/tools.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.224443359375,
+     "y": 0.006111111111111111,
+     "w": 0.113681640625,
+     "h": 0.03111111111111111
+    },
+    "en": {
+     "x": 0.645849609375,
+     "y": 0.006111111111111111,
+     "w": 0.11556640625,
+     "h": 0.03111111111111111
+    }
+   },
+   "fa": {
+    "title": "عکس گرفتن و بازرس",
+    "body": "عکس گرفتن، فریمی را که میبینی بهصورت PNG ذخیره میکند. بازرس، ستون سمت راست را باز و بسته میکند."
+   },
+   "en": {
+    "title": "Capture and Inspector",
+    "body": "Capture saves the frame you are looking at as a PNG. Inspector opens and closes the right-hand column."
+   }
+  },
+  {
+   "id": "language",
+   "shot": {
+    "fa": "shots/language.png",
+    "en": "shots/language.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.131171875,
+     "y": 0.0038888888888888888,
+     "w": 0.060771484375,
+     "h": 0.035555555555555556
+    },
+    "en": {
+     "x": 0.793916015625,
+     "y": 0.0038888888888888888,
+     "w": 0.066572265625,
+     "h": 0.035555555555555556
+    }
+   },
+   "fa": {
+    "title": "تور و زبان",
+    "body": "دکمه‌ی تور همین راهنما را دوباره باز میکند. دکمه‌ی زبان، کل رابط را بین فارسی و انگلیسی عوض میکند و جهت چیدمان هم با آن برمیگردد."
+   },
+   "en": {
+    "title": "Tour and language",
+    "body": "The tour button opens this guide again. The language button switches the whole interface between Persian and English, and the layout direction follows it."
+   }
+  },
+  {
+   "id": "window",
+   "shot": {
+    "fa": "shots/window.png",
+    "en": "shots/window.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.096552734375,
+     "y": 0.006111111111111111,
+     "w": 0.027119140625,
+     "h": 0.03111111111111111
+    },
+    "en": {
+     "x": 0.86798828125,
+     "y": 0.006111111111111111,
+     "w": 0.03701171875,
+     "h": 0.03111111111111111
+    }
+   },
+   "fa": {
+    "title": "پنجره",
+    "body": "فهرست همه‌ی پنل‌ها. تیک هر پنل را بزن تا نمایش داده شود، و با «بازنشانی چیدمان» به چیدمان پیش‌فرض برگرد."
+   },
+   "en": {
+    "title": "Window",
+    "body": "The list of every panel. Tick a panel to show it, and use Reset layout to go back to the default arrangement."
+   }
+  },
+  {
+   "id": "share",
+   "shot": {
+    "fa": "shots/share.png",
+    "en": "shots/share.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.05138671875,
+     "y": 0.006111111111111111,
+     "w": 0.037666015625,
+     "h": 0.03111111111111111
+    },
+    "en": {
+     "x": 0.9125,
+     "y": 0.006111111111111111,
+     "w": 0.03560546875,
+     "h": 0.03111111111111111
+    }
+   },
+   "fa": {
+    "title": "اشتراک",
+    "body": "پروژه‌ی ذخیره‌شده را به سرویس اشتراک میفرستد و پیوند بازبینی میدهد. این تنها جایی است که به حساب کاربری نیاز دارد؛ بقیه‌ی برنامه محلی کار میکند."
+   },
+   "en": {
+    "title": "Share",
+    "body": "Sends the saved project to the sharing service and gives you a review link. This is the one place that needs an account; everything else runs locally."
+   }
+  },
+  {
+   "id": "export",
+   "shot": {
+    "fa": "shots/export.png",
+    "en": "shots/export.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.0075,
+     "y": 0.006111111111111111,
+     "w": 0.03638671875,
+     "h": 0.03111111111111111
+    },
+    "en": {
+     "x": 0.95560546875,
+     "y": 0.006111111111111111,
+     "w": 0.03689453125,
+     "h": 0.03111111111111111
+    }
+   },
+   "fa": {
+    "title": "خروجی",
+    "body": "رندر را شروع میکند. تایم‌لاین فریم به فریم ضبط میشود و FFmpeg محلی فایل MP4 را مینویسد. صف رندر در پنل رندرها باز میشود."
+   },
+   "en": {
+    "title": "Export",
+    "body": "Starts the render. The timeline is captured frame by frame and local FFmpeg writes the MP4. The queue opens in the Renders panel."
+   }
+  },
+  {
+   "id": "compositions",
+   "shot": {
+    "fa": "shots/compositions.png",
+    "en": "shots/compositions.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.001875,
+     "y": 0.04777777777777778,
+     "w": 0.23625,
+     "h": 0.5488888888888889
+    },
+    "en": {
+     "x": 0.001875,
+     "y": 0.04777777777777778,
+     "w": 0.23625,
+     "h": 0.5488888888888889
+    }
+   },
+   "fa": {
+    "title": "کامپوزیشن‌ها",
+    "body": "فهرست صحنه‌های پروژه. روی یکی کلیک کن تا باز شود، با + در محل نشانگر پخش به تایم‌لاین اضافه‌اش کن، یا جداگانه رندرش بگیر."
+   },
+   "en": {
+    "title": "Compositions",
+    "body": "The list of the project's scenes. Click one to open it, use the plus to add it to the timeline at the playhead, or render it on its own."
+   }
+  },
+  {
+   "id": "assets",
+   "shot": {
+    "fa": "shots/assets.png",
+    "en": "shots/assets.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.001875,
+     "y": 0.04777777777777778,
+     "w": 0.23625,
+     "h": 0.5488888888888889
+    },
+    "en": {
+     "x": 0.001875,
+     "y": 0.04777777777777778,
+     "w": 0.23625,
+     "h": 0.5488888888888889
+    }
+   },
+   "fa": {
+    "title": "فایل‌ها",
+    "body": "تصویر، ویدیو و صدای پروژه. فایل‌ها را اینجا رها کن، نامشان را عوض کن یا حذفشان کن."
+   },
+   "en": {
+    "title": "Assets",
+    "body": "The project's images, video and audio. Drop files here, rename them, or delete them."
+   }
+  },
+  {
+   "id": "code",
+   "shot": {
+    "fa": "shots/code.png",
+    "en": "shots/code.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.001875,
+     "y": 0.04777777777777778,
+     "w": 0.23625,
+     "h": 0.5488888888888889
+    },
+    "en": {
+     "x": 0.001875,
+     "y": 0.04777777777777778,
+     "w": 0.23625,
+     "h": 0.5488888888888889
+    }
+   },
+   "fa": {
+    "title": "کد",
+    "body": "درخت فایل‌ها و ویرایشگر متن. هر صحنه یک فایل HTML است و هرچه اینجا بنویسی همان در پیش‌نمایش دیده میشود."
+   },
+   "en": {
+    "title": "Code",
+    "body": "The file tree and the text editor. Every scene is one HTML file, and what you write here is what the preview shows."
+   }
+  },
+  {
+   "id": "catalog",
+   "shot": {
+    "fa": "shots/catalog.png",
+    "en": "shots/catalog.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.001875,
+     "y": 0.04777777777777778,
+     "w": 0.23625,
+     "h": 0.5488888888888889
+    },
+    "en": {
+     "x": 0.001875,
+     "y": 0.04777777777777778,
+     "w": 0.23625,
+     "h": 0.5488888888888889
+    }
+   },
+   "fa": {
+    "title": "کاتالوگ",
+    "body": "کتابخانه‌ی بلوک‌های آماده: صحنه‌ها و افکت‌هایی که با یک کلیک به پروژه اضافه میشوند."
+   },
+   "en": {
+    "title": "Catalog",
+    "body": "The library of ready blocks: scenes and effects you add to the project with one click."
+   }
+  },
+  {
+   "id": "lint",
+   "shot": {
+    "fa": "shots/lint.png",
+    "en": "shots/lint.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.0075,
+     "y": 0.555,
+     "w": 0.225,
+     "h": 0.03166666666666667
+    },
+    "en": {
+     "x": 0.0075,
+     "y": 0.555,
+     "w": 0.225,
+     "h": 0.03166666666666667
+    }
+   },
+   "fa": {
+    "title": "بررسی",
+    "body": "ساختار HTML صحنه‌ها را بررسی میکند و خطاها و هشدارهایی را که پیدا کند فهرست میکند."
+   },
+   "en": {
+    "title": "Lint",
+    "body": "Checks the structure of the scenes' HTML and lists the errors and warnings it finds."
+   }
+  },
+  {
+   "id": "preview",
+   "shot": {
+    "fa": "shots/preview.png",
+    "en": "shots/preview.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.241875,
+     "y": 0.04777777777777778,
+     "w": 0.49125,
+     "h": 0.5488888888888889
+    },
+    "en": {
+     "x": 0.241875,
+     "y": 0.04777777777777778,
+     "w": 0.49125,
+     "h": 0.5488888888888889
+    }
+   },
+   "fa": {
+    "title": "پیش‌نمایش",
+    "body": "فیلم، همان‌طور که رندر میشود. روی هر عنصر کلیک کن تا انتخاب شود، یا بکش تا چند عنصر را با هم انتخاب کنی."
+   },
+   "en": {
+    "title": "Preview",
+    "body": "The film exactly as it renders. Click any element to select it, or drag to select several."
+   }
+  },
+  {
+   "id": "stage-tools",
+   "shot": {
+    "fa": "shots/stage-tools.png",
+    "en": "shots/stage-tools.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.641875,
+     "y": 0.11222222222222222,
+     "w": 0.0775,
+     "h": 0.034444444444444444
+    },
+    "en": {
+     "x": 0.641875,
+     "y": 0.11222222222222222,
+     "w": 0.0775,
+     "h": 0.034444444444444444
+    }
+   },
+   "fa": {
+    "title": "ابزارهای روی صحنه",
+    "body": "خط‌کش، حاشیه‌های امن، چسبندگی و شبکه. چیدمان دقیق با اینها انجام میشود."
+   },
+   "en": {
+    "title": "Stage tools",
+    "body": "Rulers, safe margins, snapping and the grid. This is what you lay out with."
+   }
+  },
+  {
+   "id": "transport",
+   "shot": {
+    "fa": "shots/transport.png",
+    "en": "shots/transport.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.250625,
+     "y": 0.5366666666666666,
+     "w": 0.47375,
+     "h": 0.044444444444444446
+    },
+    "en": {
+     "x": 0.250625,
+     "y": 0.5366666666666666,
+     "w": 0.47375,
+     "h": 0.044444444444444446
+    }
+   },
+   "fa": {
+    "title": "کنترل پخش",
+    "body": "پخش و توقف، تکرار، سرعت، صدا، تمام‌صفحه و فهرست میان‌برهای صفحه‌کلید. زمان فعلی و طول فیلم همینجا نوشته میشود."
+   },
+   "en": {
+    "title": "Transport",
+    "body": "Play and pause, loop, speed, volume, fullscreen and the list of keyboard shortcuts. The current time and the length of the film are written here."
+   }
+  },
+  {
+   "id": "timeline",
+   "shot": {
+    "fa": "shots/timeline.png",
+    "en": "shots/timeline.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.001875,
+     "y": 0.6033333333333334,
+     "w": 0.99625,
+     "h": 0.3933333333333333
+    },
+    "en": {
+     "x": 0.001875,
+     "y": 0.6033333333333334,
+     "w": 0.99625,
+     "h": 0.3933333333333333
+    }
+   },
+   "fa": {
+    "title": "تایم‌لاین",
+    "body": "ترتیب صحنه‌ها در زمان. کلیپ را بکش تا جابه‌جا شود، لبه‌هایش را بکش تا کوتاه یا بلند شود، و نشانگر پخش را روی هر فریم بگذار."
+   },
+   "en": {
+    "title": "Timeline",
+    "body": "The order of the scenes in time. Drag a clip to move it, drag its edges to trim it, and put the playhead on any frame."
+   }
+  },
+  {
+   "id": "timeline-tools",
+   "shot": {
+    "fa": "shots/timeline-tools.png",
+    "en": "shots/timeline-tools.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.0025,
+     "y": 0.6444444444444445,
+     "w": 0.995,
+     "h": 0.03666666666666667
+    },
+    "en": {
+     "x": 0.0025,
+     "y": 0.6444444444444445,
+     "w": 0.995,
+     "h": 0.03666666666666667
+    }
+   },
+   "fa": {
+    "title": "ابزارهای تایم‌لاین",
+    "body": "واگرد و ازنو، انتخاب ابزار، چسبندگی، ویرایش موجی، کلیدفریم، برش، ضرب و بزرگ‌نمایی."
+   },
+   "en": {
+    "title": "Timeline tools",
+    "body": "Undo and redo, the tool picker, snapping, ripple editing, keyframes, split, beats and zoom."
+   }
+  },
+  {
+   "id": "tracks",
+   "shot": {
+    "fa": "shots/tracks.png",
+    "en": "shots/tracks.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.00375,
+     "y": 0.6822222222222222,
+     "w": 0.99375,
+     "h": 0.14222222222222222
+    },
+    "en": {
+     "x": 0.0025,
+     "y": 0.6822222222222222,
+     "w": 0.99375,
+     "h": 0.14222222222222222
+    }
+   },
+   "fa": {
+    "title": "ریل‌ها و کلیپ‌ها",
+    "body": "هر کلیپ یک صحنه روی یک ریل است. روی کلیپ راست‌کلیک کن تا عملیاتش باز شود: برش، صدا، تصویر، کپی، چسباندن، تکثیر و حذف."
+   },
+   "en": {
+    "title": "Tracks and clips",
+    "body": "Each clip is a scene on a track. Right-click a clip for its actions: split, sound, picture, copy, paste, duplicate and delete."
+   }
+  },
+  {
+   "id": "design",
+   "shot": {
+    "fa": "shots/design.png",
+    "en": "shots/design.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.736875,
+     "y": 0.04777777777777778,
+     "w": 0.26125,
+     "h": 0.5488888888888889
+    },
+    "en": {
+     "x": 0.736875,
+     "y": 0.04777777777777778,
+     "w": 0.26125,
+     "h": 0.5488888888888889
+    }
+   },
+   "fa": {
+    "title": "طراحی",
+    "body": "وقتی چیزی انتخاب نشده، ده قالب فریم‌یار اینجاست: با یک کلیک، صحنه به‌عنوان کامپوزیشن تازه اضافه میشود. با انتخاب یک عنصر، ویژگی‌ها و انیمیشنش اینجا ویرایش میشود."
+   },
+   "en": {
+    "title": "Design",
+    "body": "With nothing selected, the ten Frameyar templates are here: one click adds a scene as a new composition. Select an element and its properties and animation are edited here."
+   }
+  },
+  {
+   "id": "layers",
+   "shot": {
+    "fa": "shots/layers.png",
+    "en": "shots/layers.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.736875,
+     "y": 0.04777777777777778,
+     "w": 0.26125,
+     "h": 0.5488888888888889
+    },
+    "en": {
+     "x": 0.736875,
+     "y": 0.04777777777777778,
+     "w": 0.26125,
+     "h": 0.5488888888888889
+    }
+   },
+   "fa": {
+    "title": "لایه‌ها",
+    "body": "درخت عناصر صحنه. روی هر لایه کلیک کن تا عنصرش در پیش‌نمایش انتخاب شود."
+   },
+   "en": {
+    "title": "Layers",
+    "body": "The tree of the scene's elements. Click a layer to select its element in the preview."
+   }
+  },
+  {
+   "id": "renders",
+   "shot": {
+    "fa": "shots/renders.png",
+    "en": "shots/renders.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.736875,
+     "y": 0.04777777777777778,
+     "w": 0.26125,
+     "h": 0.5488888888888889
+    },
+    "en": {
+     "x": 0.736875,
+     "y": 0.04777777777777778,
+     "w": 0.26125,
+     "h": 0.5488888888888889
+    }
+   },
+   "fa": {
+    "title": "رندرها",
+    "body": "تنظیمات خروجی و صف رندر: فرمت، اندازه، نرخ فریم و کیفیت، و بعد فهرست رندرها با پیشرفتشان."
+   },
+   "en": {
+    "title": "Renders",
+    "body": "The export settings and the queue: format, resolution, frame rate and quality, then the list of renders with their progress."
+   }
+  },
+  {
+   "id": "variables",
+   "shot": {
+    "fa": "shots/variables.png",
+    "en": "shots/variables.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.736875,
+     "y": 0.04777777777777778,
+     "w": 0.26125,
+     "h": 0.5488888888888889
+    },
+    "en": {
+     "x": 0.736875,
+     "y": 0.04777777777777778,
+     "w": 0.26125,
+     "h": 0.5488888888888889
+    }
+   },
+   "fa": {
+    "title": "متغیرها",
+    "body": "مقادیری که صحنه را پویا میکنند. اینجا تعریفشان کن، در صحنه بخوانشان و موقع رندر مقدار بده."
+   },
+   "en": {
+    "title": "Variables",
+    "body": "Declared values that make a composition dynamic. Add one here, read it in the scene, and pass values when you render."
+   }
+  },
+  {
+   "id": "blur",
+   "shot": {
+    "fa": "shots/blur.png",
+    "en": "shots/blur.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.736875,
+     "y": 0.04777777777777778,
+     "w": 0.26125,
+     "h": 0.5488888888888889
+    },
+    "en": {
+     "x": 0.736875,
+     "y": 0.04777777777777778,
+     "w": 0.26125,
+     "h": 0.5488888888888889
+    }
+   },
+   "fa": {
+    "title": "تاری",
+    "body": "میزان نرمی حرکت بین فریم‌ها را تنظیم میکند تا حرکت روان‌تر دیده شود."
+   },
+   "en": {
+    "title": "Motion blur",
+    "body": "Sets how much the frames blend while things move, so motion looks smoother."
+   }
+  },
+  {
+   "id": "slideshow",
+   "shot": {
+    "fa": "shots/slideshow.png",
+    "en": "shots/slideshow.png"
+   },
+   "rect": {
+    "fa": {
+     "x": 0.736875,
+     "y": 0.04777777777777778,
+     "w": 0.26125,
+     "h": 0.5488888888888889
+    },
+    "en": {
+     "x": 0.736875,
+     "y": 0.04777777777777778,
+     "w": 0.26125,
+     "h": 0.5488888888888889
+    }
+   },
+   "fa": {
+    "title": "اسلایدشو",
+    "body": "برای فیلم‌های تعاملی: اسلایدها، شاخه‌ها و نقاطی که بیننده میتواند رویشان کلیک کند."
+   },
+   "en": {
+    "title": "Slideshow",
+    "body": "For interactive films: the slides, the branches and the hotspots a viewer can click."
+   }
+  },
+  {
+   "id": "finish",
+   "shot": {
+    "fa": "shots/finish.png",
+    "en": "shots/finish.png"
+   },
+   "rect": {
+    "fa": null,
+    "en": null
+   },
+   "fa": {
+    "title": "حالا نوبت توست",
+    "body": "از پنل طراحی یک قالب بردار، متنش را عوض کن و خروجی بگیر. هر وقت خواستی همین تور را از نوار بالا دوباره باز کن."
+   },
+   "en": {
+    "title": "Your turn",
+    "body": "Pick a template in the Design panel, change its words, and export. You can open this tour again from the top bar."
+   }
+  }
+ ]
+}
