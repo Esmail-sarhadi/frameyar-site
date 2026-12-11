@@ -1,6 +1,6 @@
 node_modules/
 dist/
 .vercel/
-shots/
+/shots/
 .DS_Store
 *.local
