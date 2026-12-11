@@ -3,6 +3,7 @@ import type { Lang } from "../i18n";
 import { STR } from "../i18n";
 import { TOUR_STEPS } from "../tourData";
 import { prefersReducedMotion } from "../lang";
+import { RELEASE, REPO } from "../links";
 import { Reveal } from "./Reveal";
 
 interface Props {
@@ -403,9 +404,20 @@ export function OpenBand({ lang }: { lang: Lang }) {
           <p className="band-body">{t.openBody}</p>
         </Reveal>
         <Reveal className="band-actions" delay={100}>
+          <div className="band-dl">
+            <a
+              className="btn btn-primary"
+              href={RELEASE}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t.openDownload}
+            </a>
+            <p className="band-note">{t.openDownloadNote}</p>
+          </div>
           <a
             className="btn btn-light"
-            href="https://github.com/Esmail-sarhadi"
+            href={REPO}
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -438,7 +450,7 @@ export function Join({ lang, onOpenTour }: Props) {
         <div className="join-actions">
           <a
             className="btn btn-primary"
-            href="https://github.com/Esmail-sarhadi"
+            href={REPO}
             target="_blank"
             rel="noopener noreferrer"
           >

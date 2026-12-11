@@ -13,6 +13,7 @@ export const STR = {
     navJoin: "همکاری",
     navTour: "تور",
     navGithub: "گیت‌هاب",
+    navDownload: "دانلود",
     switchTo: "به انگلیسی برو",
     heroEyebrow: "استودیوی ویدیوی تو، روی ماشین تو",
     heroTitle1: "ویدیوی معرفی محصولت را",
@@ -83,6 +84,8 @@ export const STR = {
     openBody:
       "هسته تحت پروانه Apache-2.0 منتشر می‌شود. کلید تله‌متری حذف شده و رفتارش با تست ثابت شده است. می‌توانی کد را بخوانی، تغییر بدهی و توزیع کنی.",
     openCta: "سورس را ببین",
+    openDownload: "دانلود برای ویندوز",
+    openDownloadNote: "پوشه آماده · بدون Node",
     joinKicker: "همکاری",
     joinTitle1: "بیا فریم‌یار را",
     joinTitle2: "با هم بسازیم",
@@ -117,6 +120,7 @@ export const STR = {
     navJoin: "Contribute",
     navTour: "Tour",
     navGithub: "GitHub",
+    navDownload: "Download",
     switchTo: "Switch to Persian",
     heroEyebrow: "Your video studio, on your machine",
     heroTitle1: "Make your product launch video",
@@ -187,6 +191,8 @@ export const STR = {
     openBody:
       "The core is Apache-2.0. The telemetry key is gone and a test pins that behaviour. Read it, change it, ship it.",
     openCta: "Read the source",
+    openDownload: "Download for Windows",
+    openDownloadNote: "Ready folder · no Node needed",
     joinKicker: "Contribute",
     joinTitle1: "Let's build Frameyar",
     joinTitle2: "together",
