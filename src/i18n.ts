@@ -196,7 +196,7 @@ export const STR = {
     showTitle1: "Real output,",
     showTitle2: "in my own voice",
     showPromo: "Launch teaser · 32 seconds",
-    showTour: "Full studio tour · 2:56",
+    showTour: "Full studio tour · 3:16 · music, no narration",
     showNote: "Both were rendered by this studio: HTML and GSAP compositions, headless Chrome and local FFmpeg. Press play to hear the narration.",
     openKicker: "Open source",
     openTitle: "Open source, no telemetry",

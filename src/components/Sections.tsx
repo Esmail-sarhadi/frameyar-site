@@ -291,13 +291,17 @@ export function TourTeaser({ lang, onOpenTour }: Props) {
 
 /* ---------------- Made with Frameyar ---------------- */
 
-const SHOWCASE = [
-  { id: "promo", video: "/assets/videos/promo.mp4", poster: "/assets/posters/promo.webp" },
-];
-
 export function Showcase({ lang }: { lang: Lang }) {
   const t = STR[lang];
-  const captions: Record<string, string> = { promo: t.showPromo, tour: t.showTour };
+  const SHOWCASE = [
+    { id: "promo", video: "/assets/videos/promo.mp4", poster: "/assets/posters/promo.webp", caption: t.showPromo },
+    {
+      id: "tour",
+      video: lang === "fa" ? "/assets/videos/tour-fa.mp4" : "/assets/videos/tour-en.mp4",
+      poster: lang === "fa" ? "/assets/posters/tour-fa.webp" : "/assets/posters/tour-en.webp",
+      caption: t.showTour,
+    },
+  ];
   return (
     <section className="section" id="showcase">
       <div className="shell">
@@ -319,7 +323,7 @@ export function Showcase({ lang }: { lang: Lang }) {
                 playsInline
                 preload="none"
               />
-              <figcaption>{captions[item.id]}</figcaption>
+              <figcaption>{item.caption}</figcaption>
             </Reveal>
           ))}
         </div>
@@ -403,12 +407,13 @@ function GalleryCard({
 
   useEffect(() => {
     const el = holder.current;
-    if (!el || prefersReducedMotion()) return;
+    const v = video.current;
+    if (!el || !v || prefersReducedMotion()) return;
+    let inView = false;
     const io = new IntersectionObserver(
       ([entry]) => {
-        const v = video.current;
-        if (!v) return;
-        if (entry.isIntersecting) {
+        inView = entry.isIntersecting;
+        if (inView) {
           v.play().catch(() => {});
           setPlaying(true);
         } else {
@@ -419,7 +424,15 @@ function GalleryCard({
       { threshold: 0.45 },
     );
     io.observe(el);
-    return () => io.disconnect();
+    // a play() issued before the media is ready can be dropped; retry when it can play
+    const onReady = () => {
+      if (inView) v.play().catch(() => {});
+    };
+    v.addEventListener("canplay", onReady);
+    return () => {
+      io.disconnect();
+      v.removeEventListener("canplay", onReady);
+    };
   }, []);
 
   const play = () => {
