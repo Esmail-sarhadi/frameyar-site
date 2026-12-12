@@ -356,16 +356,42 @@ function GalleryCard({
   delay: number;
 }) {
   const video = useRef<HTMLVideoElement>(null);
+  const holder = useRef<HTMLDivElement>(null);
   const [playing, setPlaying] = useState(false);
 
+  useEffect(() => {
+    const el = holder.current;
+    if (!el || prefersReducedMotion()) return;
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        const v = video.current;
+        if (!v) return;
+        if (entry.isIntersecting) {
+          v.play().catch(() => {});
+          setPlaying(true);
+        } else {
+          v.pause();
+          setPlaying(false);
+        }
+      },
+      { threshold: 0.45 },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
   const play = () => {
-    if (prefersReducedMotion()) return;
     video.current?.play().catch(() => {});
     setPlaying(true);
   };
   const stop = () => {
-    video.current?.pause();
-    setPlaying(false);
+    const v = video.current;
+    if (!v) return;
+    const rect = holder.current?.getBoundingClientRect();
+    if (!rect || rect.bottom < 0 || rect.top > window.innerHeight) {
+      v.pause();
+      setPlaying(false);
+    }
   };
 
   return (
@@ -377,8 +403,8 @@ function GalleryCard({
       onMouseLeave={stop}
       onTouchStart={play}
     >
-      <div className="card-media">
-        <video src={tpl.video} poster={tpl.poster} muted loop playsInline preload="none" />
+      <div className="card-media" ref={holder}>
+        <video src={tpl.video} poster={tpl.poster} muted loop playsInline preload="metadata" />
         <span className="card-hint">
           <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true">
             <path d="M5.5 3.5 12 8l-6.5 4.5z" fill="currentColor" />
