@@ -10,6 +10,7 @@ import {
   How,
   TourTeaser,
   Templates,
+  Showcase,
   OpenBand,
   Join,
   Footer,
@@ -48,6 +49,7 @@ export default function App() {
         <How lang={lang} />
         <TourTeaser lang={lang} onOpenTour={() => openTour()} />
         <Templates lang={lang} />
+        <Showcase lang={lang} />
         <OpenBand lang={lang} />
         <Join lang={lang} onOpenTour={() => openTour()} />
       </main>

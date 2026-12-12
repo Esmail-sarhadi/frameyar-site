@@ -289,6 +289,48 @@ export function TourTeaser({ lang, onOpenTour }: Props) {
   );
 }
 
+/* ---------------- Made with Frameyar ---------------- */
+
+const SHOWCASE = [
+  { id: "promo", video: "/assets/videos/promo.mp4", poster: "/assets/posters/promo.webp" },
+];
+
+export function Showcase({ lang }: { lang: Lang }) {
+  const t = STR[lang];
+  const captions: Record<string, string> = { promo: t.showPromo, tour: t.showTour };
+  return (
+    <section className="section" id="showcase">
+      <div className="shell">
+        <Reveal className="section-head wide">
+          <p className="kicker">{t.showKicker}</p>
+          <h2>
+            {t.showTitle1}
+            <br />
+            <span className="grad-text">{t.showTitle2}</span>
+          </h2>
+        </Reveal>
+        <div className="show-grid">
+          {SHOWCASE.map((item, i) => (
+            <Reveal as="figure" className="show-card" key={item.id} delay={90 * i}>
+              <video
+                src={item.video}
+                poster={item.poster}
+                controls
+                playsInline
+                preload="none"
+              />
+              <figcaption>{captions[item.id]}</figcaption>
+            </Reveal>
+          ))}
+        </div>
+        <Reveal as="p" className="gallery-note" delay={120}>
+          {t.showNote}
+        </Reveal>
+      </div>
+    </section>
+  );
+}
+
 /* ---------------- Templates gallery ---------------- */
 
 interface Tpl {
